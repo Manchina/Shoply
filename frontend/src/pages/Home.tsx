@@ -87,7 +87,7 @@ const Home = () => {
     );
   }
 
-  // Error state
+  
   if (productsError) {
     return (
       <div style={{ minHeight: '100vh', backgroundColor: '#fafafa', paddingTop: '64px' }}>
@@ -132,7 +132,6 @@ const Home = () => {
 
   return (
     <div style={{ minHeight: '100vh', backgroundColor: '#fafafa', paddingTop: '64px' }}>
-      {/* Hero Section */}
       <div style={{
         background: 'linear-gradient(135deg, #f97316 0%, #ea580c 50%, #c2410c 100%)',
         padding: '40px 0',
